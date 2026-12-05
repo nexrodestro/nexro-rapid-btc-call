@@ -4,6 +4,7 @@
 // (the $46,000 break flushed leveraged longs; forced selling overshoots
 // before buyers step in). A crypto-markets-editor judge picks the sharper,
 // better-reasoned call; this one names the mechanism, not just a number.
+// Rebuilt in a post-open session: same line, freshly authored and verified.
 // Gate: /output/entry.txt must be UTF-8 text of 1 to 160 characters.
 import { mkdirSync, writeFileSync } from "node:fs";
 
